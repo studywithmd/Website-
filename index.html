@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern Tech Computer Institute Guraini - Empowering students with professional IT skills. Become a computer expert in 90 days.">
+    <title>Modern Tech Computer Institute Guraini | Professional IT Training</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@180.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">MODERN TECH</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admission.html">Admission</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section d-flex align-items-center text-white">
+        <div class="container text-center" data-aos="fade-up">
+            <h1 class="display-3 fw-bold mb-4">Become a Computer Expert in 90 Days</h1>
+            <p class="lead mb-5">Join Guraini's most advanced computer training center and kickstart your career today.</p>
+            <a href="admission.html" class="btn btn-primary btn-lg px-5 py-3 animated-btn">Enroll Now</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Why Choose Us?</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-card p-4 shadow-sm bg-white rounded">
+                        <i class="fas fa-desktop fa-3x mb-3 text-primary"></i>
+                        <h4>Latest Labs</h4>
+                        <p>Practice on the newest hardware and software versions.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-card p-4 shadow-sm bg-white rounded">
+                        <i class="fas fa-certificate fa-3x mb-3 text-primary"></i>
+                        <h4>ISO Certified</h4>
+                        <p>Get recognized certifications that boost your resume.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-card p-4 shadow-sm bg-white rounded">
+                        <i class="fas fa-user-tie fa-3x mb-3 text-primary"></i>
+                        <h4>Expert Trainers</h4>
+                        <p>Learn from industry professionals with years of experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Our Popular Courses</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row g-4">
+                <script>
+                    const courses = [
+                        { name: "Basic Computer", desc: "Master Windows, Internet, and basic operations." },
+                        { name: "CCC", desc: "Course on Computer Concepts for Govt. Jobs." },
+                        { name: "Tally Prime", desc: "Professional Accounting & GST training." },
+                        { name: "MS Office", desc: "Expertise in Word, Excel, and PowerPoint." },
+                        { name: "Power BI", desc: "Data visualization and business intelligence." },
+                        { name: "Typing Course", desc: "Improve speed in Hindi and English typing." }
+                    ];
+                    courses.forEach(c => {
+                        document.write(`
+                            <div class="col-md-4" data-aos="fade-up">
+                                <div class="card h-100 course-card border-0 shadow-sm">
+                                    <div class="card-body p-4 text-center">
+                                        <h4 class="card-title fw-bold text-primary">${c.name}</h4>
+                                        <p class="card-text text-muted">${c.desc}</p>
+                                        <a href="admission.html" class="btn btn-outline-primary mt-3">Learn More</a>
+                                    </div>
+                                </div>
+                            </div>
+                        `);
+                    });
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-dark text-white text-center">
+        <div class="container" data-aos="zoom-in">
+            <h2 class="mb-4">Virtual Tour & Student Feedback</h2>
+            <div class="ratio ratio-16x9 mx-auto" style="max-width: 800px;">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Institute Tour" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Our Gallery</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=60" alt="Lab" class="img-fluid rounded shadow-sm"></div>
+                <div class="col-md-4"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=500&q=60" alt="Class" class="img-fluid rounded shadow-sm"></div>
+                <div class="col-md-4"><img src="https://images.unsplash.com/photo-1524178232363-1fb28f74b5b3?auto=format&fit=crop&w=500&q=60" alt="Students" class="img-fluid rounded shadow-sm"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-primary text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Modern Tech</h5>
+                    <p>Building the future of IT in Guraini. Quality education at affordable prices.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Contact Info</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> Main Road, Guraini, UP</p>
+                    <p><i class="fas fa-phone me-2"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope me-2"></i> info@moderntech.com</p>
+                </div>
+                <div class="col-md-4 mb-4 text-center">
+                    <h5 class="fw-bold">Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0">© 2026 Modern Tech Computer Institute Guraini. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
